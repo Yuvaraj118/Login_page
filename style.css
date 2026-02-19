@@ -1,0 +1,106 @@
+
+      /* Background setup */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: #0f0f0f;
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top:80px;
+      }
+
+      /* Login box */
+      .login-container {
+        background: #1a1a1a;
+        padding: 40px 30px ;
+        border-radius: 12px;
+        width: 350px;
+        box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.8);
+        text-align: center;
+      }
+
+      .login-container h2 {
+        margin-bottom: 20px;
+        font-size: 22px;
+        font-weight: bold;
+      }
+
+      .login-container p {
+        font-size: 13px;
+        margin-bottom: 20px;
+        color: #b0b0b0;
+      }
+
+      .login-container p a {
+        color: #007bff;
+        text-decoration: none;
+      }
+
+      /* Input fields */
+      .input-field {
+        width: 100%;
+        padding: 12px;
+        margin: 10px -11px;
+        border: none;
+        border-radius: 6px;
+        background: #2a2a2a;
+        color: #fff;
+        font-size: 14px;
+      }
+
+      /* Button */
+      .btn-login {
+        width: 100%;
+        padding: 12px;
+        margin-top: 15px;
+        border: none;
+        border-radius: 6px;
+        background: #007bff;
+        color: #fff;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.3s;
+      }
+
+      .btn-login:hover {
+        background: #0056b3;
+      }
+
+      /* OR divider */
+      .or {
+        margin: 20px 0;
+        color: #777;
+        font-size: 12px;
+      }
+
+      /* Social buttons */
+      .social-login {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      .social-btn {
+        flex: 1;
+        padding: 10px;
+          border: none;
+        border-radius: 6px;
+        background: #2a2a2a;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+      }
+
+      .social-btn img {
+        width: 20px;
+        height: 20px;
+        object-fit: contain;
+      }
+
+      .social-btn:hover {
+        background: #444;
+      }
